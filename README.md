@@ -8,7 +8,7 @@ A tiny Python utility for generating friendly greetings.
 from greetings import greet
 
 print(greet("Ada"))
-# Hello, Ada! Welcome abord.
+# Hello, Ada! Welcome aboard.
 ```
 
 ## Development
