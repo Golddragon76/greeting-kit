@@ -6,4 +6,4 @@ def test_greet_includes_name():
 
 
 def test_greet_format():
-    assert greet("Ada") == "Hello, Ada! Welcome abord."
+    assert greet("Ada") == "Hello, Ada! Welcome aboard."
